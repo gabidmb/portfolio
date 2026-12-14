@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ece6e4">
-  <title>Trabalhos · Gabriela Morais</title>
+  <title>Projetos · Gabriela Morais</title>
   <style>
     @font-face{font-family:Sora;src:url('assets/sora.ttf') format('truetype');font-weight:100 800;font-display:swap}
     :root{--paper:#ece6e4;--ink:#462e2e;--pink:#f0c0da;--teal:#36c2c3;--magenta:#9a1e5a;--line:#462e2e25;--grid:40px;--page:min(1344px,calc(100% - 96px))}
@@ -306,6 +306,17 @@
       .footer-signature{font-size:clamp(1.4rem,10.4cqw,4rem)}
     }
   
+    .projects-head{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
+    .all-works{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:space-between;gap:14px;overflow:hidden;min-height:50px;padding:4px 4px 4px 20px;border:1px solid var(--magenta);border-radius:99px;background:var(--magenta);color:var(--paper);font-size:.9375rem;font-weight:650;white-space:nowrap;transition:color .26s ease}
+    .all-works::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--teal);transform:scaleX(0);transform-origin:left center;transition:transform .26s cubic-bezier(.23,1,.32,1)}
+    .all-works-icon{flex:0 0 40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--teal);color:var(--ink);font-size:1.35rem;line-height:1;transition:background-color .26s ease,color .26s ease}
+    .all-works:is(:hover,:focus-visible){color:var(--ink)}
+    .all-works:is(:hover,:focus-visible)::before{transform:scaleX(1)}
+    .all-works:is(:hover,:focus-visible) .all-works-icon{background:var(--magenta);color:var(--paper)}
+    .projects-foot{display:flex;justify-content:center;margin-top:var(--grid)}
+    @media(prefers-reduced-motion:reduce){.all-works::before{transition:none}}
+    @media(max-width:620px){.projects-head .all-works{width:100%}.projects-foot .all-works{width:100%}}
+  
     /* ---- trabalhos.html ---- */
     .works-intro{padding-block:calc(var(--grid) * 2.5) calc(var(--grid) * 1.5)}
     .back-link{display:inline-flex;align-items:center;gap:8px;font-size:.875rem;font-weight:650;padding:8px 15px;border:1px solid var(--ink);border-radius:99px;background:#fff;transition:background .22s,color .22s}
@@ -348,7 +359,7 @@
     <div class="canvas">
       <section class="works-intro wrap" id="trabalhos" aria-labelledby="trabalhos-title">
         <a class="back-link" href="index.html">← Voltar ao início</a>
-        <h1 class="works-title" id="trabalhos-title">Todos os <span>trabalhos</span></h1>
+        <h1 class="works-title" id="trabalhos-title">Todos os <span>projetos</span></h1>
         <p class="works-lead">17 projetos organizados por categoria, de UI/UX e Product Design a branding, eventos e social media.</p>
       </section>
       <div class="panel-stack works-stack wrap">
